@@ -12,4 +12,4 @@
 ## Grafica de dos columnas
 ![alt text](image-7.png)
 ## Grafica apilada 
-![alt text](image-8.png)
+![alt text](image-12.png)
